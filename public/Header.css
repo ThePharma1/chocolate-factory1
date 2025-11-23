@@ -1,0 +1,37 @@
+.header {
+  text-align: center;
+  background-color: #ffffff; /* white background like the logo */
+  padding: 60px 20px;
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 100px;
+  color: #000; /* black text */
+  margin: 0;
+  letter-spacing: 5px;
+}
+
+.subline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: -10px;
+}
+
+.estd, .year {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #000;
+}
+
+.chocolate {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: 32px;
+  letter-spacing: 4px;
+  color: #000;
+}
