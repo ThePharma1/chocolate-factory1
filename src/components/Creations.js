@@ -1,16 +1,5 @@
 import React, { useState } from "react";
 
-/*
-  Props:
-    products: filtered array to display
-    allProducts: full products list (not used heavily here but kept for admin)
-    addToCart(item)
-    isAdmin (boolean)
-    addProduct(obj)
-    updateProduct(id, updates)
-    deleteProduct(id)
-    setPage(page)
-*/
 
 function Creations({
   products,

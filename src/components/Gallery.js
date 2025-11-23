@@ -6,14 +6,6 @@ import choco4 from "../assets/choco4.jpg";
 
 const images = { 1: choco1, 2: choco2, 3: choco3, 4: choco4 };
 
-/*
-  Props:
-    items: array of products
-    addToCart(item)
-    admin (boolean)
-    toggleStock(productId)
-    deleteProduct(productId)
-*/
 
 function Gallery({ items, addToCart, admin, toggleStock, deleteProduct }) {
   return (

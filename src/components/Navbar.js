@@ -1,16 +1,8 @@
+//Cyrine Hariri & Aya suleiman
 import React from "react";
 import { FaShoppingCart } from "react-icons/fa";
 import logo from "../assets/logo.png";
 
-/*
-  Props:
-    cartCount
-    setPage(page)
-    user
-    logout()
-    searchValue
-    setSearchValue(value)
-*/
 
 function Navbar({ cartCount, setPage, user, logout, searchValue, setSearchValue }) {
   return (

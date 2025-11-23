@@ -1,12 +1,6 @@
 import React, { useState } from "react";
 
-/*
-  Full-page Login / Signup component.
-  Props:
-    onLogin(email, pass) -> can return { ok: true } or a Promise resolving to that shape
-    onSignup(email, pass, role) -> same as above
-    back() -> navigate back
-*/
+
 
 export default function AuthPage({ onLogin, onSignup, back }) {
   const [mode, setMode] = useState("login"); // "login" | "signup"

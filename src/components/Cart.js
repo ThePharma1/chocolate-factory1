@@ -1,11 +1,6 @@
 import React from "react";
 
-/*
-  Props:
-    cart: array of { cartId, id, name, price, image }
-    removeItem(cartId)
-    checkout()
-*/
+
 
 function Cart({ cart, removeItem, checkout }) {
   const total = cart.reduce((sum, item) => sum + Number(item.price || 0), 0);

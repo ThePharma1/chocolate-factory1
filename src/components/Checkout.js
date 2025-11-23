@@ -1,11 +1,5 @@
 import React, { useState } from "react";
 
-/*
-  Props:
-    cart: array
-    submitOrder(order)
-    goHome()
-*/
 
 function Checkout({ cart, submitOrder, goHome }) {
   const [name, setName] = useState("");
